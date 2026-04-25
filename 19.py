@@ -15,9 +15,9 @@ def count(a,b):
         return 1
 
     if a > b:
-        return a // b + count(a % b, b)
+        return 1 + count(a - b, b)
     
     else:
-        return b // a + count(a, b % a)
+        return 1 + count(a, b - a)
 
 print(count(13,5))
